@@ -6,7 +6,7 @@ The first socket.io stress test was run with Artillery from a machine in Souther
 
 ```
 config:
-  target: "http://157.230.6.40:3000" # Replace with your server URL
+  target: "http://localhost:3000" # Replace with your server URL
   phases:
     - duration: 60
       arrivalRate: 50 # Number of new connections per second
