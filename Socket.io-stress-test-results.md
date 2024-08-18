@@ -28,7 +28,7 @@ scenarios:
 
 ## Results
 
-`
+```
 ➜  socketio-stress-test npx artillery run socketio-stress-test.yml
 Test run id: tc7nx_mftatknybtb7badk96fect5kjqfbe_rjm6
 Phase started: unnamed (index: 0, duration: 60s) 16:14:33(-0700)
