@@ -23,8 +23,8 @@ scenarios:
 
 ### Results format
 
-![results-1](https://i.imgur.com/HbTmklP.png)
 ![results-2](https://i.imgur.com/nwMvHTw.png)
+![results-1](https://i.imgur.com/HbTmklP.png)
 
 ## Results
 
