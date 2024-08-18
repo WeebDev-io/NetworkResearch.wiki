@@ -4,7 +4,7 @@ The first socket.io stress test was run with Artillery from a machine in Souther
 
 ### socketio-stress-test.yml
 
-`
+```
 config:
   target: "http://157.230.6.40:3000" # Replace with your server URL
   phases:
@@ -19,7 +19,7 @@ scenarios:
       - emit:
           channel: 'echo' # Replace with your event name
           data: { "message": "Hello, Server!" }
-` 
+```
 
 ### Results format
 
@@ -59,4 +59,4 @@ vusers.session_length:
   median: ...................................................................... 391.6
   p95: ......................................................................... 450.4
   p99: ......................................................................... 507.8
-`
+```
