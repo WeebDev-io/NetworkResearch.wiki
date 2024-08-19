@@ -33,7 +33,7 @@ scenarios:
 ![results-2](https://i.imgur.com/nwMvHTw.png)
 ![results-1](https://i.imgur.com/HbTmklP.png)
 
-## Results
+## Test #1 Results
 
 ```
 ➜  socketio-stress-test npx artillery run socketio-stress-test.yml
@@ -111,7 +111,7 @@ module.exports = {
 };
 ```
 
-## Results
+## Test #2 Results
 
 ```
 --------------------------------
