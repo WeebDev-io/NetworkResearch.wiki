@@ -21,6 +21,11 @@ scenarios:
           data: { "message": "Hello, Server!" }
 ```
 
+### Server info
+
+2 vCPU cores @ 2GHz, 512KB cache, 4GB vRAM
+Locale: NYC, US
+
 ### Results format
 
 ![results-2](https://i.imgur.com/nwMvHTw.png)
