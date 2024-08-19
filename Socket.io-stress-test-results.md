@@ -1,6 +1,6 @@
 # Socket.io Artillery Stress Testing
 
-The first socket.io stress test was run with Artillery from a machine in Southern California with the following configuration:
+The first socket.io stress test was run with [Artillery](https://artillery.io/) from a machine in Southern California with the following configuration:
 
 ### socketio-stress-test.yml
 
