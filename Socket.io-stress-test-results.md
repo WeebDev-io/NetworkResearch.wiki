@@ -138,3 +138,5 @@ vusers.session_length:
   p95: ......................................................................... 658.6
   p99: ......................................................................... 854.2
 ```
+
+The similarity in test results indicates that payload size, at this scope, does not significantly impact performance.
