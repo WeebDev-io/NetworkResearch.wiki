@@ -2,6 +2,13 @@
 
 The first socket.io stress test was run with [Artillery](https://artillery.io/) from a machine in Southern California with the following configuration:
 
+
+### Server info
+
+2 vCPU cores @ 2GHz, 512KB cache, 4GB vRAM
+
+Locale: NYC, US
+
 ### socketio-stress-test.yml
 
 ```
@@ -20,12 +27,6 @@ scenarios:
           channel: 'echo' # Replace with your event name
           data: { "message": "Hello, Server!" }
 ```
-
-### Server info
-
-2 vCPU cores @ 2GHz, 512KB cache, 4GB vRAM
-
-Locale: NYC, US
 
 ### Results format
 
