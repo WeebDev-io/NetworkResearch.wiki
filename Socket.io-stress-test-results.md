@@ -24,6 +24,7 @@ scenarios:
 ### Server info
 
 2 vCPU cores @ 2GHz, 512KB cache, 4GB vRAM
+
 Locale: NYC, US
 
 ### Results format
