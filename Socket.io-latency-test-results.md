@@ -1,4 +1,4 @@
-I used a VPN to proxy into different parts of the world to report latency from different servers using the `ping` command on a Linux machine.
+I used a VPN to proxy into different parts of the world to report latency from different servers using the `ping` command on a Linux machine. The server is located in NYC, USA.
 
 ## Results
 
