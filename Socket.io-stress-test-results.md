@@ -150,3 +150,58 @@ vusers.session_length:
 ```
 
 The similarity in test results indicates that payload size, at this scope, does not significantly impact performance.
+
+## Test #3 Results
+
+The third test was conducted with a realistic server message of the game state, which is a 2D array with 50 rows of 20 columns, with each cell containing an object with x- and y- coordinates, a username, and the color of the block. The YAML configuration for Artillery is as follows:
+
+```
+config:
+  target: "http://157.230.6.40:3000" # Replace with your server URL
+  phases:
+    - duration: 60
+      arrivalRate: 16 # Number of new connections per second
+      concurrency: 16 # Ensure all users are active concurrently
+  processor: "./custom-processor.js"
+  
+
+scenarios:
+  - name: 'My Socket.IO test'
+    engine: socketio
+    flow:
+      - function: "generateRandomString"
+      - loop:
+          - emit:
+              channel: 'echo' # Replace with your event name
+              data: { "message": "{{ randomString }}" }
+        count: 5
+```
+
+```
+--------------------------------
+Summary report @ 17:42:45(-0700)
+--------------------------------
+
+socketio.emit: ................................................................. 4800
+socketio.emit_rate: ............................................................ 96/sec
+socketio.response_time:
+  min: ......................................................................... 0
+  max: ......................................................................... 1.7
+  mean: ........................................................................ 0.1
+  median: ...................................................................... 0
+  p95: ......................................................................... 0.3
+  p99: ......................................................................... 0.5
+vusers.completed: .............................................................. 960
+vusers.created: ................................................................ 960
+vusers.created_by_name.My Socket.IO test: ...................................... 960
+vusers.failed: ................................................................. 0
+vusers.session_length:
+  min: ......................................................................... 358.1
+  max: ......................................................................... 974.5
+  mean: ........................................................................ 420.6
+  median: ...................................................................... 399.5
+  p95: ......................................................................... 671.9
+  p99: ......................................................................... 788.5
+```
+
+The testing framework was configured to send game state updates 5 times per second to 16 distinct users. This provides a realistic example of sharing game state from the server for live updates to multiple players and spectators.
