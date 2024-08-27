@@ -268,3 +268,5 @@ vusers.session_length:
 ```
 
 The testing framework was configured to send game state updates 5 times per second to 16 distinct users, as well as receive the game state back from each user. This provides a realistic example of sharing game state to and from the server for live updates to multiple players and spectators.
+
+As the payload on both client side and server side increases, the latency of sending and receiving messages increases in step - though at this version of the game state, which is larger than a typical Tetris board to account for any additions to the passed state, latency does not increase past 10ms, and connection integrity is preserved.
