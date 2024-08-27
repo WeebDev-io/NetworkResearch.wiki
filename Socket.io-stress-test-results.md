@@ -267,4 +267,4 @@ vusers.session_length:
 
 ```
 
-The testing framework was configured to send game state updates 5 times per second to 16 distinct users, as well as receive the game state back from each user. This provides a realistic example of sharing game state from the server for live updates to multiple players and spectators.
+The testing framework was configured to send game state updates 5 times per second to 16 distinct users, as well as receive the game state back from each user. This provides a realistic example of sharing game state to and from the server for live updates to multiple players and spectators.
